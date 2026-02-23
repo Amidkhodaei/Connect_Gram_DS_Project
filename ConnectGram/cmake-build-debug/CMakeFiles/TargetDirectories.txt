@@ -1,0 +1,3 @@
+C:/Users/Amid/Desktop/ConnectGram/cmake-build-debug/CMakeFiles/ConnectGram.dir
+C:/Users/Amid/Desktop/ConnectGram/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Amid/Desktop/ConnectGram/cmake-build-debug/CMakeFiles/rebuild_cache.dir
